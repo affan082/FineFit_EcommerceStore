@@ -1,6 +1,7 @@
 import { Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import CategorySection from "../components/product/CategorySection";
+import heroImage from "../assets/Banner.webp";
 
 const Home = () => {
   return (
@@ -11,11 +12,17 @@ const Home = () => {
         style={{
           height: "70vh",
           backgroundColor: "#1A1A1A",
-          color: "#FAFAF8",
+
+          backgroundImage: `url(${heroImage})`,
+          backgroundSize: "cover", // fills the whole area
+          backgroundPosition: "center", // which part stays visible when cropped
+          // color: "#FAFAF8",
+          color: "#1A1A1A",
           paddingLeft: "8%",
         }}
       >
-        <div className="tag-label mb-3" style={{ color: "#B8B8B8" }}>
+        {/* <div className="tag-label mb-3" style={{ color: "#B8B8B8" }}> */}
+        <div className="tag-label mb-3" style={{ color: "#1A1A1A" }}>
           MEN'S ESSENTIALS
         </div>
         <h1 className="brand-wordmark display-3 mb-3">
