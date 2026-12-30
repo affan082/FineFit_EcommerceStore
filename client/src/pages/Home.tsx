@@ -1,7 +1,7 @@
 import { Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import CategorySection from "../components/product/CategorySection";
-import heroImage from "../assets/Banner2.webp";
+import heroImage from "../assets/banner2.webp";
 
 const Home = () => {
   return (
